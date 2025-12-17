@@ -7,7 +7,7 @@ export default function Home() {
   return (
 <div>
   <section className="h-screen bg-amber-200">
-
+    <p>jhvghj</p>
   </section>
 
    <section className="h-screen bg-amber-800">
